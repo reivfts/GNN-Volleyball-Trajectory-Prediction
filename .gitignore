@@ -1,0 +1,15 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS/editor artifacts
+.DS_Store
+Thumbs.db
+
+# Large local data (keep splits and code in repo)
+dataset/
+
+# Optional local outputs
+results/
